@@ -1,0 +1,27 @@
+{
+  "total_tracts": 3161,
+  "total_pantries": 684,
+  "total_population": 8622467,
+  "area_median_income": 78750,
+  "underserved_pop": 2595096,
+  "underserved_pct": 30.1,
+  "score_counts": {
+    "underserved": 646,
+    "well_covered": 216,
+    "oversupplied": 204,
+    "neutral": 1176,
+    "no_data": 919
+  },
+  "source_counts": {
+    "NYC Open Data": 684
+  },
+  "missing_counties": [
+    "09001"
+  ],
+  "methodology": {
+    "acs_year": 2022,
+    "low_income_poverty_threshold": 0.2,
+    "low_income_income_fraction": 0.8,
+    "adequate_density_per_10k": 1.0
+  }
+}
